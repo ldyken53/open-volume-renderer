@@ -240,6 +240,7 @@ render_a_frame(std::shared_ptr<MainRenderer> ren, vec2i frame_size, int frame_in
 extern "C" int
 main(int ac, char** av)
 {
+  return 0;
   CmdArgs args("Batch Renderer", ac, av);
 
   ovr::Scene scene = ovr::scene::create_json_scene(args.scene());
